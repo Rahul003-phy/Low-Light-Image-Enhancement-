@@ -1,677 +1,297 @@
-# 🎓 CSE Thesis Research Roadmap: LLM & Image Processing
+# 📚 Thesis Research Paper Repository
 
-## 📌 Overview
+## 1. Repository Overview
 
-This repository documents the complete process of conducting an undergraduate CSE thesis, from selecting a research topic to completing experiments, writing the thesis, and preparing for the final defense.
+This repository contains research papers, paper summaries, notes, methodologies, datasets, and experimental findings related to my undergraduate thesis.
 
-**Research Areas:**
+**Research Area:** Large Language Models (LLM) and Image Processing
 
-- Large Language Models (LLM)
-- Image Processing
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
+**Purpose:** To collect, organize, analyze, and compare existing research papers to identify research gaps and develop a suitable thesis methodology.
 
 **Research Duration:** 6–9 Months
-**Daily Study Time:** 2–3 Hours
-**Research Level:** Beginner to Intermediate
 
 ---
 
-## 🎯 Research Goals
+## 2. Research Objectives
 
-- Understand the fundamental research process.
-- Learn how to read and analyze academic research papers.
-- Identify a research gap.
-- Develop research questions and objectives.
-- Prepare and submit a research proposal.
-- Learn Image Processing and LLM fundamentals.
-- Implement and evaluate research models.
-- Conduct experiments and analyze results.
-- Write a complete thesis.
-- Prepare for thesis defense.
+The main objectives of this repository are:
 
----
-
-# 🔬 Main Thesis Research Workflow
-
-1. Topic Selection
-2. Literature Review
-3. Research Gap Identification
-4. Research Questions and Objectives
-5. Proposal Preparation
-6. Methodology Design
-7. Dataset Collection and Preparation
-8. Implementation
-9. Experimentation
-10. Results and Analysis
-11. Thesis Writing
-12. Supervisor Feedback and Revision
-13. Thesis Defense
-14. Final Submission
+- Collect relevant research papers from trusted academic sources.
+- Understand existing research methods and techniques.
+- Identify commonly used datasets and models.
+- Compare the performance of different approaches.
+- Identify limitations in existing research.
+- Find potential research gaps.
+- Develop a strong literature review.
+- Support the development of the proposed thesis.
 
 ---
 
-# 📚 Phase 1: Topic Selection
+## 3. Research Paper Categories
 
-## Objective
+Organize papers into the following categories:
 
-Select a research topic that is realistic, meaningful, and achievable within the thesis timeline.
-
-## Potential Research Areas
-
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Large Language Models
-- Computer Vision
-- Image Processing
-- Natural Language Processing
-- Vision-Language Models
-
-## Potential Thesis Topics
-
-1. Image-Based Plant Disease Classification and LLM-Assisted Explanation.
-2. Image-Based Question Answering Using Vision-Language Models.
-3. Intelligent Document Image Processing Using OCR and LLMs.
-4. Image Captioning Using Vision-Language Models.
-5. Evaluating LLM-Assisted Visual Understanding.
-
-## Topic Selection Checklist
-
-- [ ] Identify a research area.
-- [ ] Select a specific problem.
-- [ ] Check available datasets.
-- [ ] Check available research papers.
-- [ ] Identify possible research gaps.
-- [ ] Discuss the topic with the supervisor.
-- [ ] Finalize the research title.
+| Category | Description |
+|---|---|
+| Image Processing | Image enhancement, segmentation, preprocessing, feature extraction |
+| Computer Vision | Image classification, object detection, image recognition |
+| Deep Learning | CNN, ResNet, Vision Transformer, MobileNet |
+| Large Language Models | GPT, LLaMA, Gemini, BERT |
+| Vision-Language Models | CLIP, BLIP, LLaVA |
+| Image Captioning | Generating text descriptions from images |
+| Visual Question Answering | Answering questions about images |
+| Image + LLM Integration | Using LLMs to interpret or explain image-based predictions |
 
 ---
 
-# 📖 Phase 2: Literature Review
-
-## Objective
-
-Understand existing research and identify limitations in previous studies.
-
-## Research Paper Sources
-
-- Google Scholar
-- IEEE Xplore
-- ScienceDirect
-- SpringerLink
-- arXiv
-
-## How to Read a Research Paper
-
-1. Read the Abstract.
-2. Read the Introduction.
-3. Understand the Problem Statement.
-4. Read the Methodology.
-5. Examine the Results.
-6. Read the Discussion.
-7. Read the Conclusion.
-8. Identify Limitations and Future Work.
-9. Write your own research notes.
-
-## Literature Review Matrix
-
-| Paper   | Year | Method | Dataset | Results | Limitations |
-| ------- | ---- | ------ | ------- | ------- | ----------- |
-| Paper 1 |      |        |         |         |             |
-| Paper 2 |      |        |         |         |             |
-| Paper 3 |      |        |         |         |             |
-| Paper 4 |      |        |         |         |             |
-| Paper 5 |      |        |         |         |             |
-
-## Literature Review Checklist
-
-- [ ] Collect 20–30 relevant papers.
-- [ ] Read the most relevant papers carefully.
-- [ ] Maintain a literature review matrix.
-- [ ] Identify previous methods.
-- [ ] Compare previous research.
-- [ ] Identify limitations.
-- [ ] Identify possible research gaps.
-- [ ] Write Chapter 2.
-
----
-
-# 🔎 Phase 3: Research Gap Identification
-
-## Objective
-
-Identify an important problem that has not been sufficiently addressed by existing research.
-
-## Possible Research Gaps
-
-- Limited dataset diversity.
-- Poor model generalization.
-- Lack of comparative evaluation.
-- Computational efficiency limitations.
-- Limited explanation quality.
-- Lack of factual verification.
-- Poor evaluation of generated outputs.
-- Lack of robustness testing.
-
-## Research Gap Checklist
-
-- [ ] Analyze previous studies.
-- [ ] Identify their limitations.
-- [ ] Compare different approaches.
-- [ ] Identify unexplored problems.
-- [ ] Verify the gap using research literature.
-- [ ] Discuss the gap with the supervisor.
-
----
-
-# ❓ Phase 4: Research Questions and Objectives
-
-## Research Questions (RQ)
-
-Research questions define what the thesis intends to investigate.
-
-Example:
-
-- RQ1: How effectively can image-processing models perform the selected classification task?
-- RQ2: How effectively can an LLM generate explanations based on model outputs?
-- RQ3: How accurate and consistent are the generated explanations?
-
-## Research Objectives
-
-- Develop an image-based classification system.
-- Compare selected image-processing or deep-learning models.
-- Integrate an LLM into the research framework.
-- Evaluate the quality of generated explanations.
-- Analyze experimental results.
-
-## Checklist
-
-- [ ] Define research questions.
-- [ ] Define research objectives.
-- [ ] Ensure objectives are measurable.
-- [ ] Ensure objectives address the research gap.
-
----
-
-# 📝 Phase 5: Research Proposal
-
-## Proposal Structure
-
-1. Title
-2. Introduction
-3. Problem Statement
-4. Motivation
-5. Research Objectives
-6. Research Questions
-7. Background Study
-8. Literature Review
-9. Research Gap
-10. Methodology
-11. Dataset
-12. Tools and Techniques
-13. Expected Outcomes
-14. References
-
-## Checklist
-
-- [ ] Complete the proposal draft.
-- [ ] Review the proposal.
-- [ ] Discuss with the supervisor.
-- [ ] Revise the proposal.
-- [ ] Obtain approval.
-
----
-
-# 🧠 Phase 6: Research Methodology
-
-## Objective
-
-Design the research framework and experimental procedure.
-
-## Methodology Components
-
-- Research Design
-- Dataset Selection
-- Data Preprocessing
-- Image Processing
-- Model Selection
-- LLM Selection
-- Experimental Setup
-- Evaluation Metrics
-- Result Analysis
-
-## Example Research Framework
+## 4. Repository Folder Structure
 
 ```text
-Dataset Collection
-        |
-        v
-Image Preprocessing
-        |
-        v
-Image Model Implementation
-        |
-        v
-Model Prediction
-        |
-        v
-LLM Integration
-        |
-        v
-Explanation Generation
-        |
-        v
-Evaluation
-        |
-        v
-Results and Analysis
-```
-
-## Checklist
-
-- [ ] Define research design.
-- [ ] Select dataset.
-- [ ] Select image models.
-- [ ] Select LLM.
-- [ ] Define preprocessing techniques.
-- [ ] Define evaluation metrics.
-- [ ] Design experiments.
-
----
-
-# 🗂️ Phase 7: Dataset Preparation
-
-## Objective
-
-Collect, understand, and prepare the dataset for experimentation.
-
-## Dataset Tasks
-
-1. Collect dataset.
-2. Check dataset license.
-3. Understand dataset structure.
-4. Identify classes and labels.
-5. Check missing data.
-6. Check duplicate images.
-7. Check corrupted images.
-8. Preprocess images.
-9. Split dataset.
-10. Prepare training and testing data.
-
-## Example Dataset Split
-
-| Dataset    | Percentage |
-| ---------- | ---------: |
-| Training   |        70% |
-| Validation |        15% |
-| Testing    |        15% |
-
-## Checklist
-
-- [ ] Dataset collected.
-- [ ] Dataset license checked.
-- [ ] Dataset structure understood.
-- [ ] Labels verified.
-- [ ] Data quality checked.
-- [ ] Preprocessing completed.
-- [ ] Dataset split prepared.
-- [ ] Data leakage risks checked.
-
----
-
-# 💻 Phase 8: Programming and Implementation
-
-## Programming Languages
-
-- Python
-
-## Libraries and Tools
-
-| Technology       | Purpose                    |
-| ---------------- | -------------------------- |
-| Python           | Programming                |
-| NumPy            | Numerical computation      |
-| Pandas           | Data processing            |
-| Matplotlib       | Visualization              |
-| OpenCV           | Image processing           |
-| Scikit-learn     | Machine learning           |
-| TensorFlow/Keras | Deep learning              |
-| Hugging Face     | LLMs and pretrained models |
-| Google Colab     | Cloud-based experiments    |
-| Git              | Version control            |
-| GitHub           | Research code management   |
-
-## Implementation Tasks
-
-- [ ] Install necessary libraries.
-- [ ] Load dataset.
-- [ ] Preprocess data.
-- [ ] Implement baseline model.
-- [ ] Train the model.
-- [ ] Evaluate the model.
-- [ ] Implement additional models.
-- [ ] Compare model performance.
-- [ ] Integrate LLM.
-- [ ] Generate explanations.
-- [ ] Evaluate LLM outputs.
-- [ ] Save models.
-- [ ] Save experimental results.
-
----
-
-# 🧪 Phase 9: Experimentation
-
-## Objective
-
-Conduct experiments to answer research questions.
-
-## Example Experiments
-
-| Experiment   | Objective                    |
-| ------------ | ---------------------------- |
-| Experiment 1 | Baseline model evaluation    |
-| Experiment 2 | Alternative model evaluation |
-| Experiment 3 | Preprocessing comparison     |
-| Experiment 4 | Hyperparameter tuning        |
-| Experiment 5 | Prompt comparison            |
-| Experiment 6 | LLM output evaluation        |
-| Experiment 7 | Robustness evaluation        |
-
-## Experiment Log
-
-| Experiment | Configuration | Result | Observation |
-| ---------- | ------------- | ------ | ----------- |
-| Exp 1      |               |        |             |
-| Exp 2      |               |        |             |
-| Exp 3      |               |        |             |
-| Exp 4      |               |        |             |
-
-## Checklist
-
-- [ ] Define experimental setup.
-- [ ] Run baseline experiment.
-- [ ] Run comparative experiments.
-- [ ] Record results.
-- [ ] Save model configurations.
-- [ ] Save experiment logs.
-- [ ] Ensure reproducibility.
-
----
-
-# 📊 Phase 10: Results and Analysis
-
-## Image Model Evaluation
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
-- Inference Time
-- Model Size
-
-## LLM Evaluation
-
-- Factual Correctness
-- Relevance
-- Consistency
-- Completeness
-- Hallucination
-- Human Evaluation (if applicable)
-
-## Visualization
-
-- Accuracy Comparison.
-- Precision and Recall Comparison.
-- F1-score Comparison.
-- Confusion Matrix.
-- Training and Validation Loss.
-- Model Size Comparison.
-- Inference Time Comparison.
-
-## Checklist
-
-- [ ] Calculate evaluation metrics.
-- [ ] Generate graphs.
-- [ ] Generate confusion matrices.
-- [ ] Compare models.
-- [ ] Analyze results.
-- [ ] Identify limitations.
-- [ ] Answer research questions.
-
----
-
-# ✍️ Phase 11: Thesis Writing
-
-## Thesis Structure
-
-### Abstract
-
-Briefly summarize the problem, methodology, results and conclusion.
-
-### Chapter 1: Introduction
-
-- Introduction
-- Background
-- Problem Statement
-- Motivation
-- Objectives
-- Research Questions
-- Scope
-
-### Chapter 2: Literature Review
-
-- Related Studies
-- Existing Methods
-- Previous Research
-- Limitations
-- Research Gap
-
-### Chapter 3: Methodology
-
-- Research Framework
-- Dataset
-- Preprocessing
-- Models
-- LLM Integration
-- Experimental Setup
-- Evaluation Metrics
-
-### Chapter 4: Results and Discussion
-
-- Experimental Results
-- Model Comparison
-- Graphs
-- Evaluation
-- Analysis
-- Discussion
-
-### Chapter 5: Conclusion and Future Work
-
-- Conclusion
-- Research Contributions
-- Limitations
-- Future Work
-
-### Additional Sections
-
-- Acknowledgment
-- Table of Contents
-- List of Figures
-- List of Tables
-- References
-- Appendix
-
-## Checklist
-
-- [ ] Chapter 1 completed.
-- [ ] Chapter 2 completed.
-- [ ] Chapter 3 completed.
-- [ ] Chapter 4 completed.
-- [ ] Chapter 5 completed.
-- [ ] Abstract completed.
-- [ ] References completed.
-- [ ] Appendix prepared.
-
----
-
-# 👨‍🏫 Phase 12: Supervisor Feedback
-
-## Tasks
-
-- Meet the supervisor regularly.
-- Discuss research progress.
-- Share literature review.
-- Discuss methodology.
-- Share experimental results.
-- Submit draft chapters.
-- Revise according to feedback.
-
-## Checklist
-
-- [ ] Regular supervisor meetings.
-- [ ] Progress reports.
-- [ ] Draft submissions.
-- [ ] Corrections completed.
-- [ ] Final supervisor feedback addressed.
-
----
-
-# 🎤 Phase 13: Thesis Defense
-
-## Presentation Structure
-
-1. Title
-2. Introduction
-3. Problem Statement
-4. Motivation
-5. Research Gap
-6. Objectives
-7. Literature Review
-8. Methodology
-9. Dataset
-10. Proposed Framework
-11. Experiments
-12. Results
-13. Discussion
-14. Limitations
-15. Conclusion
-16. Future Work
-
-## Viva Preparation
-
-- Why did you choose this topic?
-- What is your research gap?
-- What is your contribution?
-- Why did you choose this dataset?
-- Why did you select these models?
-- How does your methodology work?
-- What are your evaluation metrics?
-- What are your limitations?
-- What is your future work?
-
-## Checklist
-
-- [ ] Presentation prepared.
-- [ ] Presentation practiced.
-- [ ] Research questions understood.
-- [ ] Methodology understood.
-- [ ] Code understood.
-- [ ] Results understood.
-- [ ] Viva questions practiced.
-
----
-
-# 📅 8-Month Thesis Timeline
-
-| Month   | Activities                              |
-| ------- | --------------------------------------- |
-| Month 1 | Topic selection, research basics        |
-| Month 2 | Literature review, research gap         |
-| Month 3 | Proposal, Python and ML basics          |
-| Month 4 | Dataset, preprocessing, baseline models |
-| Month 5 | Model implementation and training       |
-| Month 6 | LLM integration and experiments         |
-| Month 7 | Results, analysis, thesis chapters      |
-| Month 8 | Revision, defense, final submission     |
-
----
-
-# ⏰ Daily Research Routine
-
-| Activity               |      Duration |
-| ---------------------- | ------------: |
-| Research paper reading | 30–45 minutes |
-| Theory and learning    |    30 minutes |
-| Coding and experiments | 60–90 minutes |
-| Documentation          |    30 minutes |
-| Progress review        |    15 minutes |
-
----
-
-# 📁 Suggested Project Structure
-
-```text
-Thesis_Research/
+Thesis-Research/
 │
-├── dataset/
-├── notebooks/
-├── src/
-├── experiments/
-├── results/
-│   ├── graphs/
-│   ├── metrics/
-│   └── confusion_matrix/
-├── saved_models/
-├── literature_review/
-├── proposal/
-├── thesis_document/
-├── references/
 ├── README.md
-└── requirements.txt
+│
+├── Research_Papers/
+│   ├── 01_Image_Processing/
+│   ├── 02_Computer_Vision/
+│   ├── 03_Deep_Learning/
+│   ├── 04_Large_Language_Models/
+│   ├── 05_Vision_Language_Models/
+│   ├── 06_Image_Captioning/
+│   └── 07_Image_LLM_Integration/
+│
+├── Paper_Summaries/
+│   ├── Paper_01.md
+│   ├── Paper_02.md
+│   └── Paper_03.md
+│
+├── Literature_Review/
+│   ├── Literature_Matrix.xlsx
+│   └── Literature_Review_Draft.md
+│
+├── Research_Gap/
+│   └── Research_Gap_Analysis.md
+│
+├── Datasets/
+│   └── Dataset_Information.md
+│
+├── Methodology/
+│   └── Proposed_Methodology.md
+│
+├── References/
+│   └── References.bib
+│
+└── Notes/
+    └── Research_Notes.md
 ```
 
 ---
 
-# ✅ Final Thesis Completion Checklist
+## 5. Research Paper Information Template
 
-- [ ] Research topic finalized.
-- [ ] Supervisor approval obtained.
-- [ ] Literature review completed.
-- [ ] Research gap identified and verified.
-- [ ] Research questions defined.
-- [ ] Research objectives defined.
-- [ ] Proposal approved.
-- [ ] Methodology finalized.
-- [ ] Dataset prepared.
-- [ ] Implementation completed.
-- [ ] Experiments completed.
-- [ ] Results analyzed.
-- [ ] Thesis chapters written.
-- [ ] References verified.
-- [ ] Supervisor feedback addressed.
-- [ ] Final thesis formatted.
-- [ ] Defense presentation prepared.
-- [ ] Viva preparation completed.
-- [ ] Final thesis submitted.
+For every research paper, create a separate Markdown file inside `Paper_Summaries/`.
+
+Use this template:
+
+### Paper Information
+
+**Paper ID:** RP-001
+
+**Paper Title:** 
+
+**Authors:** 
+
+**Publication Year:** 
+
+**Journal / Conference:** 
+
+**DOI / Paper URL:** 
+
+**Paper Category:** 
+
+**Research Area:** 
+
+### 5.1 Abstract Summary
+
+Write a short summary of the paper in your own words.
+
+- What is the research about?
+- What problem does it address?
+- What is the main contribution?
+
+### 5.2 Research Problem
+
+What problem are the authors trying to solve?
+
+### 5.3 Research Objectives
+
+What are the main objectives of this research?
+
+### 5.4 Methodology
+
+| Component | Information |
+|---|---|
+| Proposed Method | |
+| Algorithm / Model | |
+| Framework | |
+| Programming Language | |
+| Tools / Libraries | |
+| Dataset | |
+| Evaluation Metrics | |
+
+### 5.5 Experimental Results
+
+| Metric | Reported Result |
+|---|---|
+| Accuracy | |
+| Precision | |
+| Recall | |
+| F1-Score | |
+| Other Metrics | |
+
+*Only record metrics actually reported in the paper. Include the experimental setting when necessary.*
+
+### 5.6 Main Findings
+
+Write the important findings of the research.
+
+1. 
+2. 
+3. 
+
+### 5.7 Limitations
+
+What limitations did the authors mention?
+
+- 
+- 
+- 
+
+### 5.8 Research Gap / Future Work
+
+What problems remain unsolved?
+
+What future research did the authors suggest?
+
+### 5.9 Relevance to My Thesis
+
+Explain how this paper relates to my research.
+
+- Which technique can I learn from it?
+- Can I use its dataset?
+- Can I compare its model with another model?
+- Does it help identify a research gap?
+
+### 5.10 Personal Notes
+
+Write your own observations, questions, and ideas.
 
 ---
 
-## 📌 Research Principles
+## 6. Research Paper Tracking Table
 
-- Never fabricate experimental results.
-- Cite original research sources.
-- Maintain proper academic integrity.
-- Document all experiments.
-- Keep research code organized.
-- Avoid data leakage.
-- Understand every model you use.
-- Follow your supervisor's instructions.
-- Follow your university's thesis guidelines.
-- Revise your work regularly.
+Maintain a master list of all collected papers.
+
+| Paper ID | Year | Research Area | Model / Technique | Dataset | Status |
+|---|---|---|---|---|---|
+| RP-001 | | Image Processing | | | To Read |
+| RP-002 | | Deep Learning | | | Reading |
+| RP-003 | | LLM | | | Completed |
+| RP-004 | | Vision-Language | | | To Read |
+
+**Paper Status:**
+- To Read
+- Reading
+- Summary Completed
+- Analyzed
+- Used in Literature Review
 
 ---
 
-**Research Goal:** Conduct a reproducible, well-documented, scientifically justified undergraduate CSE thesis in the areas of LLM and Image Processing.
+## 7. How to Find Research Papers
+
+Use reliable academic sources:
+
+1. Google Scholar — https://scholar.google.com/
+2. IEEE Xplore — https://ieeexplore.ieee.org/
+3. SpringerLink — https://link.springer.com/
+4. ScienceDirect — https://www.sciencedirect.com/
+5. ACM Digital Library — https://dl.acm.org/
+6. arXiv — https://arxiv.org/
+
+### Suggested Search Keywords
+
+```text
+Large Language Models for Image Understanding
+
+Image Processing Using Deep Learning
+
+Vision Language Models for Image Classification
+
+LLM-Based Image Explanation
+
+Image Captioning Using Large Language Models
+
+Multimodal Large Language Models
+
+Vision-Language Model Evaluation
+
+Deep Learning and LLM Integration
+```
+
+---
+
+## 8. Literature Review Preparation
+
+After reading multiple papers, compare their research approaches.
+
+| Paper | Method | Dataset | Main Contribution | Limitation |
+|---|---|---|---|---|
+| RP-001 | | | | |
+| RP-002 | | | | |
+| RP-003 | | | | |
+| RP-004 | | | | |
+
+Use this comparison to identify:
+
+- What has already been researched?
+- Which models are commonly used?
+- What datasets are available?
+- What limitations appear repeatedly?
+- What research questions remain unanswered?
+
+**Important:** A research gap should be supported by evidence from multiple papers, not simply by an assumption that nobody has studied the topic.
+
+---
+
+## 9. Paper Reading Workflow
+
+Follow this process for every paper:
+
+1. Read the title and abstract.
+2. Understand the research problem.
+3. Read the introduction.
+4. Identify the research objectives.
+5. Study the proposed methodology.
+6. Understand the dataset.
+7. Examine the experimental results.
+8. Read the discussion and limitations.
+9. Identify future research directions.
+10. Complete the paper summary template.
+
+---
+
+## 10. Research Paper Management Checklist
+
+- [ ] Find relevant research papers.
+- [ ] Download the original PDF.
+- [ ] Verify publication details and DOI.
+- [ ] Assign a unique Paper ID.
+- [ ] Save the PDF in the correct category.
+- [ ] Read the paper.
+- [ ] Complete the summary template.
+- [ ] Record methodology and dataset.
+- [ ] Record reported results.
+- [ ] Identify limitations.
+- [ ] Add the paper to the literature matrix.
+- [ ] Record its relevance
