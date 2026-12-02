@@ -88,9 +88,10 @@ Thesis-Research/
 ---
 
 ## 5. Research Paper Information Template
-
+```
 For every research paper, create a separate Markdown file inside `Paper_Summaries/`.
 
+```
 Use this template:
 
 ### Paper Information
